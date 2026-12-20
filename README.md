@@ -48,9 +48,53 @@
 ---
 
 <div align="center">
-  <a href="https://github.com/Guimemee/fiap-computer-engineering-portfolio">
-    <img src="./assets/card_projetos_academicos.svg" alt="Projeto Acadêmico FIAP • Challenges &amp; Global Solutions" width="100%" style="max-width: 880px;" />
-  </a>
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./assets/header_challenges.svg" width="600" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-challenge-2022-haoc"><img src="./assets/ch_2022.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-challenge-2024-sanofi"><img src="./assets/ch_2024.svg" width="290" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-challenge-2023-natura"><img src="./assets/ch_2023.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-challenge-2025-spi-metaindustria"><img src="./assets/ch_2025.svg" width="290" /></a></td>
+  </tr>
+</table>
+</div>
+
+---
+
+<div align="center">
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./assets/header_gs.svg" width="600" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-electrical-engineering-lab-skills"><img src="./assets/gs_2022_1.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-digital-circuits-and-logic"><img src="./assets/gs_2022_2.svg" width="290" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-advanced-programming-and-mobile-dev"><img src="./assets/gs_2023_1.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-embedded-systems"><img src="./assets/gs_2023_2.svg" width="290" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-sistemas-operacionais"><img src="./assets/gs_2024_1.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-computer-engineering-portfolio"><img src="./assets/gs_2024_2.svg" width="290" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-computacao-distribuida-e-cloud-computing"><img src="./assets/gs_2025_1.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-computer-engineering-portfolio"><img src="./assets/gs_2025_2.svg" width="290" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-sistemas-de-tempo-real"><img src="./assets/gs_2026_1.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee/fiap-computer-engineering-portfolio"><img src="./assets/gs_2026_2.svg" width="290" /></a></td>
+  </tr>
+</table>
 </div>
 
 ---
