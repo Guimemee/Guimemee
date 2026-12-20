@@ -47,17 +47,13 @@
 
 ---
 
-### 🏛️ // PROJETOS ACADÊMICOS
-
 <div align="center">
-  <img src="./assets/card_challenges.svg" alt="Projeto Acadêmico FIAP • Corporate Challenges" width="100%" style="max-width: 620px;" />
+  <a href="https://github.com/Guimemee/fiap-computer-engineering-portfolio">
+    <img src="./assets/card_projetos_academicos.svg" alt="Projeto Acadêmico FIAP • Challenges &amp; Global Solutions" width="100%" style="max-width: 880px;" />
+  </a>
 </div>
 
-<br>
-
-<div align="center">
-  <img src="./assets/card_global_solutions.svg" alt="Projeto Acadêmico FIAP • Global Solutions" width="100%" style="max-width: 620px;" />
-</div>
+---
 
 ---
 
