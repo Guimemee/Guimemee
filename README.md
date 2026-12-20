@@ -30,22 +30,7 @@
 
 <br>
 
-<!-- PORTFÓLIO GITPAGE & CONEXÕES -->
-<p align="center">
-  <a href="https://guimemee.github.io/">
-    <img src="https://img.shields.io/badge/Portfólio_GitPage-guimemee.github.io-00f2fe?style=for-the-badge&logo=googlechrome&logoColor=070d18" alt="Portfólio GitPage" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/guimemee/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://g.dev/guimemee">
-    <img src="https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer" />
-  </a>
-</p>
 
----
 
 <div align="center">
 <table>
@@ -101,19 +86,11 @@
 
 ---
 
-### 💼 // ECOSSISTEMA CORPORATIVO & AUTOMAÇÕES INDUSTRIAIS
-
-<details open>
-<summary><strong>📊 Visualizar Acervo de Automações Corporativas Homologadas</strong></summary>
-<br>
-
-* **📊 Microsoft Power BI & DAX Avançado:** 155+ relatórios e dashboards corporativos confidenciais desenvolvidos para monitoramento operacional, controle de SLAs de expedição, conciliação fiscal e engenharia de custos operacionais.
-* **📱 Microsoft Power Apps:** Aplicações Canvas integradas a Dataverse e SharePoint com uso de Collections, GroupBy, Merge e modelagem relacional.
-* **🤖 SAP GUI & Bots Python/VBScript:** Mais de 110 rotinas de automação robótica de processos (RPA) para lançamentos em massa no módulo SAP EWM/MM, emissão automatizada de ordens e reconciliação fiscal.
-* **🗄️ SQL & Data Warehouse:** 45 scripts de DDL, views analíticas, stored procedures e rotinas de ingestão no Oracle Cloud, BigQuery e PostgreSQL.
-
-> *Todo o framework de automações corporativas públicas está documentado em [portfolio-codigos-geral](https://github.com/Guimemee/portfolio-codigos-geral).*
-</details>
+<div align="center">
+  <a href="https://github.com/Guimemee/portfolio-codigos-geral">
+    <img src="./assets/card_ecossistema.svg" alt="Ecossistema Corporativo &amp; Automações Industriais" width="600" />
+  </a>
+</div>
 
 ---
 
@@ -151,21 +128,17 @@ guilherme@fiap:~$ █
 ### 📬 // CONECTE-SE COMIGO
 
 <div align="center">
-
-  <a href="https://guimemee.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Acessar_Portfólio_GitPage-00f2fe?style=for-the-badge&logo=googlechrome&logoColor=070d18" alt="Cyber Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/guimemee/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://g.dev/guimemee" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Guimemee" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<table>
+  <tr>
+    <td align="center"><a href="https://guimemee.github.io" target="_blank"><img src="./assets/conn_gitpage.svg" width="290" /></a></td>
+    <td align="center"><a href="https://www.linkedin.com/in/guimemee/" target="_blank"><img src="./assets/conn_linkedin.svg" width="290" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://g.dev/guimemee" target="_blank"><img src="./assets/conn_google.svg" width="290" /></a></td>
+    <td align="center"><a href="https://github.com/Guimemee" target="_blank"><img src="./assets/conn_github.svg" width="290" /></a></td>
+  </tr>
+</table>
+</div>
   </a>
 
   <br><br>
