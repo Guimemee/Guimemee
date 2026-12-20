@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="290" height="74" viewBox="0 0 290 74" fill="none">
-  <rect width="288" height="72" x="1" y="1" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-  <rect x="14" y="10" width="44" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <text x="36.0" y="24" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600" fill="#58a6ff">2024</text>
-  <text x="14" y="46" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#c9d1d9">2024 - Sanofi</text>
-  <text x="14" y="62" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">IA para Processos Farmacêuticos</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="58" viewBox="0 0 290 58" fill="none">
+  <rect width="288" height="56" x="1" y="1" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="14" y="24" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#c9d1d9">2024 - Sanofi</text>
+  <text x="14" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">IA para Processos Farmacêuticos</text>
 </svg>
