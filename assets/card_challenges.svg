@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="230" viewBox="0 0 620 230" fill="none">
+    <style>
+        .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; rx: 6px; }
+        .section { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #8b949e; }
+        .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #58a6ff; }
+        .year { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 600; fill: #58a6ff; }
+        .text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #c9d1d9; }
+        .muted { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #8b949e; font-style: italic; }
+        .badge { fill: #161b22; stroke: #30363d; stroke-width: 1; rx: 4px; }
+        .divider { stroke: #21262d; stroke-width: 1; }
+    </style>
+    <rect width="618" height="228" x="1" y="1" class="bg"/>
+
+    <!-- Header -->
+    <g transform="translate(20, 16)">
+        <text x="0" y="12" class="section">▼ Projeto Acadêmico • FIAP</text>
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="#58a6ff" x="0" y="24">
+            <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/>
+        </svg>
+        <text x="20" y="36" class="title">Corporate Challenges FIAP (4 Projetos)</text>
+    </g>
+
+    <line x1="20" y1="68" x2="600" y2="68" class="divider"/>
+
+    <!-- 2022 -->
+    <g transform="translate(20, 82)">
+        <rect x="0" y="0" width="48" height="22" class="badge"/>
+        <text x="24" y="15" text-anchor="middle" class="year">2022</text>
+        <text x="62" y="15" class="text">Hospital Alemão Oswaldo Cruz (HAOC) — Exoesqueleto controlado por Brain Machine</text>
+    </g>
+
+    <!-- 2023 -->
+    <g transform="translate(20, 116)">
+        <rect x="0" y="0" width="48" height="22" class="badge"/>
+        <text x="24" y="15" text-anchor="middle" class="year">2023</text>
+        <text x="62" y="15" class="text">Natura — Customer Experience &amp; Retail Tech</text>
+    </g>
+
+    <!-- 2024 -->
+    <g transform="translate(20, 150)">
+        <rect x="0" y="0" width="48" height="22" class="badge"/>
+        <text x="24" y="15" text-anchor="middle" class="year">2024</text>
+        <text x="62" y="15" class="text">Sanofi — Inteligência Artificial para Processos Farmacêuticos</text>
+    </g>
+
+    <!-- 2025 -->
+    <g transform="translate(20, 184)">
+        <rect x="0" y="0" width="48" height="22" class="badge"/>
+        <text x="24" y="15" text-anchor="middle" class="year">2025</text>
+        <text x="62" y="15" class="text">SPI / Metaindústria — <tspan class="muted">Em definição</tspan></text>
+    </g>
+</svg>

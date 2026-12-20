@@ -49,49 +49,15 @@
 
 ### 🏛️ // PROJETOS ACADÊMICOS
 
-Os **Corporate Challenges da FIAP** representam desafios de inovação aberta realizados em parceria anual direta com grandes multinacionais e hospitais de referência:
+<div align="center">
+  <img src="./assets/card_challenges.svg" alt="Projeto Acadêmico FIAP • Corporate Challenges" width="100%" style="max-width: 620px;" />
+</div>
 
-| Ano | Empresa | Projeto | Repositório |
-| :---: | :--- | :--- | :---: |
-| **2022** | **Hospital Alemão Oswaldo Cruz (HAOC)** | Robótica hospitalar autônoma de leitos, telemetria clínica em tempo real, modelagem CAD 3D no Autodesk Inventor e análise de break-even de viabilidade econômica. | [🌐 Portal Live](https://guimemee.github.io/fiap-challenge-2022-haoc/)<br>[📂 Repositório](https://github.com/Guimemee/fiap-challenge-2022-haoc) |
-| **2023** | **Natura** | Monitoramento ambiental amazônico com rede de telemetria LoRaWAN de longo alcance, rastreabilidade de bioeconomia, backend Java Clean Code e IA para biomassa. | [🌐 Portal Live](https://guimemee.github.io/fiap-challenge-2023-natura/)<br>[📂 Repositório](https://github.com/Guimemee/fiap-challenge-2023-natura) |
-| **2024** | **Sanofi** | Embarcação não tripulada (USV) autônoma para coleta de microplásticos aquáticos, propulsão elétrica solar, detecção por visão computacional YOLOv8 e navegação GPS-RTK. | [🌐 Portal Live](https://guimemee.github.io/fiap-challenge-2024-sanofi/)<br>[📂 Repositório](https://github.com/Guimemee/fiap-challenge-2024-sanofi) |
-| **2025** | **SPI / Metaindústria** | Gêmeos Digitais 3D na nuvem, células robóticas de manufatura flexível 4.0, barramento determinístico industrial OPC UA e governança de cibersegurança fabril sob norma IEC 62443. | [🌐 Portal Live](https://guimemee.github.io/fiap-challenge-2025-spi-metaindustria/)<br>[📂 Repositório](https://github.com/Guimemee/fiap-challenge-2025-spi-metaindustria) |
-
-<details>
-<summary><strong>📄 Visualizar Artigos e Cadernos Técnicos Internos dos Challenges</strong></summary>
 <br>
 
-* **Hospital Alemão Oswaldo Cruz (2022):**
-  * [NeuroSky & Circuitos Digitais: Delimitação Lógica da Solução](./oswaldo-cruz-docs/digital_circuits_neurosky.md)
-  * [Estudo de Física: Balança de Precisão e Células de Carga (HX711)](./oswaldo-cruz-docs/physics_scale_hx711.md)
-  * [Internet das Coisas (IoT): Protocolo MQTT na Indústria 4.0](./oswaldo-cruz-docs/iot_mqtt_industry.md)
-  * [Design Mecânico: Concepção do Robô Auxiliar e Modelagem 3D (CAD)](./oswaldo-cruz-docs/robotics_oswaldo_cruz.md)
-* **Cadernos Científicos & Sprints:**
-  * [Sprint 1 & 2: Exoesqueleto Robótico para Reabilitação Patelofemoral (BCI NeuroSky, Metrologia [90°, 180°] e Telemetria BLE)](./fiap-challenges/EXOESQUELETO_REABILITACAO_HOSPITAL_OSWALDO_CRUZ.md)
-  * [Sprint 3 & 4: Resolução Completa de Otimização (RDP), Robô Skatista (ECFO Física) e Controle Manual de Motor de Passo](./fiap-challenges/ENTREGA_SPRINT_3_E_4_RESOLUCAO_COMPLETA.md)
-  * [Modelos CAD 3D (.ipt - Autodesk Inventor) & Literatura Científica: Encaixe do Motor e Eixo Articular](./fiap-challenges/cad-models/Encaixe-Motor.ipt)
-  * [Firmware Oficial do Motor de Passo (Modo Half-Step 8 Fases sem Bibliotecas)](./fiap-challenges/controle_motor_passo_halfstep.ino)
-  * [Visão Computacional: Detecção de Padrões com YOLOv8](./fiap-challenges/Imagens_Checkpoint_4_PARTE_01_Modelos_de_Vis%C3%A3o_Computacional_com_Yolo_V8_.ipynb)
-</details>
-
----
-
-### 🌐 // GLOBAL SOLUTIONS FIAP (9 PROJETOS INTERDISCIPLINARES)
-
-Projetos semestrais interdisciplinares de alta densidade técnica abrangendo todas as cadeiras de engenharia da FIAP (2 por ano de 2022 a 2025 e 1 no último ano letivo de 2026):
-
-| Período | Tema | Projeto | Repositório |
-| :---: | :--- | :--- | :---: |
-| `2022 • 1º Sem` | **⚡ Electrical Mobility** | Dimensionamento de powertrain e instrumentação física de grandezas de veículos elétricos modulares (velocidade, torque, baterias). | [🔗 Acessar](https://github.com/Guimemee/fiap-electrical-engineering-lab-skills) |
-| `2022 • 2º Sem` | **🚗 Smart Mobility** | Sistema de sensoriamento IoT automotivo, rastreamento GPS/GSM, circuitos lógicos de bancada e modelagem CAD veicular. | [🔗 Acessar](https://github.com/Guimemee/fiap-digital-circuits-and-logic) |
-| `2023 • 1º Sem` | **🌱 Tech for Good** | Analisador automático de solo com PCB dedicada KiCad, telemetria contínua Java (pH, condutividade e umidade) e fotobiologia microcontrolada. | [🔗 Acessar](https://github.com/Guimemee/fiap-advanced-programming-and-mobile-dev) |
-| `2023 • 2º Sem` | **👕 TechCare 4 All** | Camiseta inteligente (*smartshirt*) para monitoramento de sinais vitais (ECG, temperatura corporal e pressão arterial) com Bluetooth. | [🔗 Acessar](https://github.com/Guimemee/fiap-embedded-systems) |
-| `2024 • 1º Sem` | **🌊 Blue Future** | Embarcação autônoma USV para contenção marinha com RTOS determinístico, IA de visão computacional e simulação Cisco Packet Tracer. | [🔗 Acessar](https://github.com/Guimemee/fiap-sistemas-operacionais) |
-| `2024 • 2º Sem` | **🔋 Green Energy** | Infraestrutura para eletromobilidade, balanceamento inteligente de rede elétrica, telemetria em nuvem e dashboards analíticos de recarga. | [🔗 Acessar](https://github.com/Guimemee/fiap-computer-engineering-portfolio) |
-| `2025 • 1º Sem` | **🌍 ESA Digital Twin Earth** | Gêmeos digitais planetários orientados a microsserviços distribuídos em nuvem e processamento de fluxos geoespaciais em tempo real. | [🔗 Acessar](https://github.com/Guimemee/fiap-computacao-distribuida-e-cloud-computing) |
-| `2025 • 2º Sem` | **🤖 Indústria 5.0** | Robótica colaborativa (Cobots), modelagem de autômatos celulares, linguagens formais e governança de segurança cibernética fabril (IEC 62443). | [🔗 Acessar](https://github.com/Guimemee/fiap-computer-engineering-portfolio) |
-| `2026 • 1º Sem` | **🛰️ Deep Space Network** | Infraestrutura de missão crítica e tolerância a falhas para operações em espaço profundo com FreeRTOS e automação autônoma de nós de telemetria. | [🔗 Acessar](https://github.com/Guimemee/fiap-sistemas-de-tempo-real) |
+<div align="center">
+  <img src="./assets/card_global_solutions.svg" alt="Projeto Acadêmico FIAP • Global Solutions" width="100%" style="max-width: 620px;" />
+</div>
 
 ---
 
