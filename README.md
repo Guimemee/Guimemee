@@ -94,38 +94,17 @@
 
 ---
 
-### 🛠️ // STACK TECNOLÓGICO & COMPETÊNCIAS
-
 <div align="center">
-
-| Categoria | Tecnologias & Ferramentas Homologadas |
-| :--- | :--- |
-| **Linguagens & Scripts** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" /> <img src="https://img.shields.io/badge/SQL_/_T--SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" /> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/VBScript-0078D7?style=flat-square&logo=windows&logoColor=white" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> |
-| **Dados & Cloud** | <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlecloud&logoColor=white" /> <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" /> |
-| **Corporativo & RPA** | <img src="https://img.shields.io/badge/SAP_ERP_/_EWM-0FAAFF?style=flat-square&logo=sap&logoColor=white" /> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/Power_Apps-742774?style=flat-square&logo=powerapps&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> |
-| **Hardware & IoT** | <img src="https://img.shields.io/badge/ESP32_/_Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" /> <img src="https://img.shields.io/badge/FreeRTOS-16C60C?style=flat-square&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" /> <img src="https://img.shields.io/badge/LoRaWAN-005C8A?style=flat-square&logo=wifi&logoColor=white" /> <img src="https://img.shields.io/badge/OPC_UA-1B365D?style=flat-square&logo=dependabot&logoColor=white" /> |
-
+  <img src="./assets/card_stack.svg" alt="Stack Tecnológico &amp; Competências" width="600" />
 </div>
 
 ---
 
-### 💻 // TERMINAL CLI
-
-```bash
-guilherme@fiap:~$ ./query_acervo.sh --summary
-⚡ GUILHERME MACÁRIO DA SILVA — SUMMARY DA GRADUAÇÃO & CARREIRA
-[ACADÊMICO] FIAP • Engenharia de Computação (2022 - 2026)
-[CHALLENGES] 4 Parcerias Concluídas: HAOC, Natura, Sanofi, SPI Metaindústria
-[GLOBAL SOL] 9 Projetos Semestrais Homologados (2/ano até 2025 | 1 em 2026)
-[DATA & BI]  155+ Power BIs Corporativos Privados | 45 Scripts SQL DW
-[AUTOMAÇÕES] 110+ Scripts SAP GUI & Python RPA de Alta Performance
-[STATUS]     100% dos Repositórios Oficiais Conectados e Auditados
-guilherme@fiap:~$ █
-```
+<div align="center">
+  <img src="./assets/card_terminal.svg" alt="Terminal CMD" width="600" />
+</div>
 
 ---
-
-### 📬 // CONECTE-SE COMIGO
 
 <div align="center">
 <table>

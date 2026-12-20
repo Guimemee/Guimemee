@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" fill="none">
+  <rect width="598" height="268" x="1" y="1" rx="6" fill="#0c0c0c" stroke="#30363d" stroke-width="1"/>
+  <rect width="598" height="32" x="1" y="1" rx="6" fill="#1f242c"/>
+  <rect width="598" height="10" x="1" y="23" fill="#1f242c"/>
+  <text x="14" y="22" font-family="Consolas,ui-monospace,monospace" font-size="13.5" fill="#cccccc">C:\Windows\System32\cmd.exe — query_acervo.bat</text>
+  <text x="536" y="22" font-family="Consolas,monospace" font-size="13.5" fill="#8b949e">─  □  ✕</text>
+  <line x1="1" y1="33" x2="599" y2="33" stroke="#30363d" stroke-width="1"/>
+
+  <text x="16" y="60" font-family="Consolas,ui-monospace,monospace" font-size="14.5" fill="#cccccc">C:\Users\guilherme&gt; <tspan fill="#58a6ff">query_acervo.bat --summary</tspan></text>
+  <text x="16" y="88" font-family="Consolas,ui-monospace,monospace" font-size="14.5" font-weight="700" fill="#ffffff">GUILHERME MACARIO DA SILVA - SUMMARY</text>
+  <text x="16" y="114" font-family="Consolas,ui-monospace,monospace" font-size="14" fill="#39d353">[ACADEMICO]  <tspan fill="#cccccc">FIAP • Eng. de Computacao (2022 - 2026)</tspan></text>
+  <text x="16" y="138" font-family="Consolas,ui-monospace,monospace" font-size="14" fill="#39d353">[CHALLENGES] <tspan fill="#cccccc">4 Parcerias: HAOC, Natura, Sanofi, SPI</tspan></text>
+  <text x="16" y="162" font-family="Consolas,ui-monospace,monospace" font-size="14" fill="#39d353">[GLOBAL SOL] <tspan fill="#cccccc">10 Projetos Semestrais (2022 - 2026)</tspan></text>
+  <text x="16" y="186" font-family="Consolas,ui-monospace,monospace" font-size="14" fill="#39d353">[DATA &amp; BI]  <tspan fill="#cccccc">155+ Power BIs | 45 Scripts SQL DW</tspan></text>
+  <text x="16" y="210" font-family="Consolas,ui-monospace,monospace" font-size="14" fill="#39d353">[AUTOMACOES] <tspan fill="#cccccc">110+ Scripts SAP GUI &amp; Python RPA</tspan></text>
+  <text x="16" y="242" font-family="Consolas,ui-monospace,monospace" font-size="14.5" fill="#cccccc">C:\Users\guilherme&gt; <tspan fill="#ffffff">█</tspan></text>
+</svg>

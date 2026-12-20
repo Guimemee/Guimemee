@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="284" viewBox="0 0 600 284" fill="none">
+  <rect width="598" height="282" x="1" y="1" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="20" y="34" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#58a6ff">Stack Tecnológico &amp; Competências</text>
+  <line x1="20" y1="50" x2="580" y2="50" stroke="#21262d" stroke-width="1"/>
+
+  <text x="20" y="78" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Linguagens &amp; Scripts</text>
+  <text x="20" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14.5" fill="#c9d1d9">Python • PySpark • SQL / T-SQL • DAX • C++ • Java • VBScript • Bash</text>
+
+  <text x="20" y="134" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Dados &amp; Cloud</text>
+  <text x="20" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14.5" fill="#c9d1d9">Databricks • BigQuery • Oracle Cloud • PostgreSQL • Azure • Hadoop</text>
+
+  <text x="20" y="190" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Corporativo &amp; RPA</text>
+  <text x="20" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14.5" fill="#c9d1d9">SAP ERP / EWM • Power BI • Power Apps • Docker • Git</text>
+
+  <text x="20" y="246" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Hardware &amp; IoT</text>
+  <text x="20" y="268" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14.5" fill="#c9d1d9">ESP32 / Arduino • FreeRTOS • KiCad • LoRaWAN • OPC UA</text>
+</svg>
